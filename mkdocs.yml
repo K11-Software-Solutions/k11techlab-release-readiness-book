@@ -1,9 +1,9 @@
 site_name: "Release Readiness Agent: Shipping with Evidence"
 site_description: "The K11 QA manual: testing with AI agents and MCP servers, and release decisions you can defend."
 site_author: Kavita Jadhav
-site_url: https://k11-software-solutions.github.io/k11techlab-qa-manual/
-repo_url: https://github.com/K11-Software-Solutions/k11techlab-qa-manual
-repo_name: k11techlab-qa-manual
+site_url: https://k11-software-solutions.github.io/k11techlab-release-readiness-book/
+repo_url: https://github.com/K11-Software-Solutions/k11techlab-release-readiness-book
+repo_name: k11techlab-release-readiness-book
 edit_uri: edit/main/docs/
 copyright: "© 2026 Kavita Jadhav, K11 Software Solutions · CC BY-NC-SA 4.0"
 

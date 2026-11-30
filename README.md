@@ -4,7 +4,7 @@
 
 **Testing with AI agents and MCP servers, and release decisions you can defend.**
 
-Read it free online: **https://k11-software-solutions.github.io/k11techlab-qa-manual/**
+Read it free online: **https://k11-software-solutions.github.io/k11techlab-release-readiness-book/**
 
 This is the manual for the K11 QA system: ten open-source MCP servers that let Claude (or any MCP client) test web UIs,
 mobile apps, APIs, messaging, performance and LLM features, each leaving evidence a reviewer can check, and the release gate

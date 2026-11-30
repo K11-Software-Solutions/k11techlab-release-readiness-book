@@ -1,4 +1,6 @@
-# Shipping with Evidence
+# Release Readiness Agent
+
+## Shipping with Evidence
 
 **The K11 QA manual: testing with AI agents and MCP servers, and release decisions you can defend.**
 

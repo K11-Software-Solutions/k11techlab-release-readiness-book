@@ -1,4 +1,6 @@
-# Shipping with Evidence: the K11 QA manual
+# Release Readiness Agent: Shipping with Evidence
+
+*The K11 QA manual*
 
 **Testing with AI agents and MCP servers, and release decisions you can defend.**
 
@@ -35,7 +37,7 @@ python tools/gen_appendices.py <tools.json> <folder of --help outputs>
 The PDF is built from the same pages (needs Node with Playwright, and `pymupdf`):
 
 ```bash
-mkdocs build && python tools/build_pdf.py <path to the playwright package>   # pdf/shipping-with-evidence.pdf
+mkdocs build && python tools/build_pdf.py <path to the playwright package>   # pdf/release-readiness-agent.pdf
 ```
 
 ## Corrections

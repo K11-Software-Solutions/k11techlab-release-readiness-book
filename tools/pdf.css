@@ -67,7 +67,8 @@ img { max-width: 100%; }
                 background: radial-gradient(circle, rgba(167,99,235,.25), rgba(167,99,235,0) 62%); }
 .cover > * { position: relative; z-index: 1; }
 .cover-brand { font-size: 10pt; letter-spacing: .3em; font-weight: 700; color: #f5c96a; }
-.cover-title { font-size: 50pt; line-height: 1.02; color: #ffffff; margin: 34mm 0 8mm; }
+.cover-title { font-size: 50pt; line-height: 1.02; color: #ffffff; margin: 34mm 0 5mm; }
+.cover-subtitle { font-size: 24pt; font-weight: 700; color: #2dd4bf; margin: 0 0 9mm; }
 .cover-sub { font-size: 14pt; color: #b9c6dc; line-height: 1.45; }
 .cover-verdicts { margin: 18mm 0; display: flex; gap: 6pt; flex-wrap: wrap; }
 .cover-verdicts .v { font-size: 10pt; font-weight: 700; border-radius: 20pt; padding: 4pt 11pt; }

@@ -14,7 +14,7 @@ const { pathToFileURL } = require("url");
   await page.waitForFunction(() => document.body.getAttribute("data-ready"), null, { timeout: 60000 });
   if ((await page.evaluate(() => document.body.getAttribute("data-ready"))) !== "1") console.warn("warning: diagrams did not render");
   const footer = `<div style="font-size:7.5pt;width:100%;padding:0 20mm;color:#7a849a;display:flex;justify-content:space-between;font-family:Segoe UI,Arial,sans-serif">
-    <span>Shipping with Evidence · K11 Software Solutions</span><span class="pageNumber"></span></div>`;
+    <span>Release Readiness Agent · Shipping with Evidence</span><span class="pageNumber"></span></div>`;
   await page.pdf({
     path: path.join(dir, "body.pdf"), format: "A4", printBackground: true, preferCSSPageSize: true,
     displayHeaderFooter: true, headerTemplate: "<span></span>", footerTemplate: footer,

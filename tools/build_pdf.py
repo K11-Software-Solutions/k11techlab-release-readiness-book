@@ -1,7 +1,7 @@
 """Build the PDF edition from the built site, so the website and the PDF always have the same content.
 
     mkdocs build
-    python tools/build_pdf.py [path to the playwright package]     # writes pdf/shipping-with-evidence.pdf
+    python tools/build_pdf.py [path to the playwright package]     # writes pdf/release-readiness-agent.pdf
 
 It reads the nav from mkdocs.yml, takes each built page's article, and makes one print-ready HTML file with a
 copyright page, a table of contents, chapter page breaks and links rewritten to point inside the book. The cover is
@@ -26,7 +26,8 @@ OUT = ROOT / "pdf"
 COVER = """
 <section class="cover">
   <div class="cover-brand">K11 SOFTWARE SOLUTIONS</div>
-  <h1 class="cover-title">Shipping with<br/>Evidence</h1>
+  <h1 class="cover-title">Release Readiness<br/>Agent</h1>
+  <p class="cover-subtitle">Shipping with Evidence</p>
   <p class="cover-sub">The K11 QA manual: testing with AI agents and MCP servers,<br/>and release decisions you can defend</p>
   <div class="cover-verdicts"><span class="v ship">Ship</span><span class="v cond">Conditions</span>
     <span class="v human">Needs a person</span><span class="v block">Block</span></div>
@@ -135,7 +136,7 @@ def main() -> None:
         '<!doctype html><html lang="en"><head><meta charset="utf-8">'
         f"<title>{html.escape(CONFIG['site_name'])}</title><style>{style}</style>"
         '<script src="https://cdn.jsdelivr.net/npm/mermaid@10.9.1/dist/mermaid.min.js"></script></head><body>'
-        '<section class="copyright"><p><strong>Shipping with Evidence</strong><br/>The K11 QA manual</p>'
+        '<section class="copyright"><p><strong>Release Readiness Agent</strong><br/>Shipping with Evidence<br/>The K11 QA manual</p>'
         "<p>© 2026 Kavita Jadhav, K11 Software Solutions.</p>"
         "<p>This edition is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International "
         "(CC BY-NC-SA 4.0): creativecommons.org/licenses/by-nc-sa/4.0. The tools it describes are MIT licensed.</p>"
@@ -184,10 +185,10 @@ def main() -> None:
         level = 1 if title.startswith(("Part ", "Appendices")) else 2
         outline.append([level, title, link["page"] + offset + 1])
     pdf.set_toc([[1, "Cover", 1], [1, "Contents", toc_index + offset + 1]] + outline)
-    pdf.set_metadata({"title": "Shipping with Evidence", "author": "Kavita Jadhav",
+    pdf.set_metadata({"title": "Release Readiness Agent: Shipping with Evidence", "author": "Kavita Jadhav",
                       "subject": "The K11 QA manual", "creator": "K11 Software Solutions"})
-    pdf.save(OUT / "shipping-with-evidence.pdf", garbage=3, deflate=True)
-    print(f"pdf/shipping-with-evidence.pdf: {pdf.page_count} pages")
+    pdf.save(OUT / "release-readiness-agent.pdf", garbage=3, deflate=True)
+    print(f"pdf/release-readiness-agent.pdf: {pdf.page_count} pages")
 
 
 if __name__ == "__main__":

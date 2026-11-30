@@ -1,0 +1,88 @@
+site_name: "Shipping with Evidence"
+site_description: "The K11 QA manual: testing with AI agents and MCP servers, and release decisions you can defend."
+site_author: Kavita Jadhav
+site_url: https://k11-software-solutions.github.io/k11techlab-qa-manual/
+repo_url: https://github.com/K11-Software-Solutions/k11techlab-qa-manual
+repo_name: k11techlab-qa-manual
+edit_uri: edit/main/docs/
+copyright: "© 2026 Kavita Jadhav, K11 Software Solutions · CC BY-NC-SA 4.0"
+
+theme:
+  name: material
+  language: en
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: teal
+      toggle: { icon: material/weather-night, name: Dark mode }
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: teal
+      toggle: { icon: material/weather-sunny, name: Light mode }
+  features:
+    - navigation.sections
+    - navigation.indexes
+    - navigation.footer
+    - navigation.top
+    - toc.follow
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+    - content.action.edit
+  icon:
+    repo: fontawesome/brands/github
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc: { permalink: true }
+  - pymdownx.details
+  - pymdownx.highlight: { anchor_linenums: true }
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences:
+      custom_fences:
+        - { name: mermaid, class: mermaid, format: !!python/name:pymdownx.superfences.fence_code_format }
+  - pymdownx.tabbed: { alternate_style: true }
+  - pymdownx.tasklist: { custom_checkbox: true }
+
+plugins:
+  - search
+
+nav:
+  - "Home": index.md
+  - Part I. Foundations:
+      - "1. Shipping with evidence": part1/01-why.md
+      - "2. The system at a glance": part1/02-system.md
+      - "3. Install and set up": part1/03-setup.md
+      - "4. Ask before you build": part1/04-ask-first.md
+  - Part II. Producing evidence:
+      - "5. Web UI tests: Playwright QA": part2/05-playwright.md
+      - "6. Web UI tests: Selenium QA": part2/06-selenium.md
+      - "7. Mobile apps: Appium QA": part2/07-appium.md
+      - "8. API contracts": part2/08-contract.md
+      - "9. API functional tests": part2/09-functional.md
+      - "10. API security": part2/10-security.md
+      - "11. Integration and messaging": part2/11-integration.md
+      - "12. Performance": part2/12-performance.md
+      - "13. LLM apps and agents": part2/13-llm.md
+  - Part III. Deciding:
+      - "14. Release Gate": part3/14-release-gate.md
+      - "15. In CI with the GitHub Action": part3/15-action.md
+      - "16. Before you push: the Release Readiness Agent": part3/16-agent.md
+  - Part IV. In practice:
+      - "17. End to end: K11 Shop": part4/17-walkthrough.md
+      - "18. Adopting it in a team": part4/18-adoption.md
+      - "19. Troubleshooting": part4/19-troubleshooting.md
+  - Appendices:
+      - "A. The .qa-mcp folder": appendix/a-qa-mcp.md
+      - "B. Release Gate rules": appendix/b-rules.md
+      - "C. Command reference": appendix/c-commands.md
+      - "D. MCP tools": appendix/d-tools.md
+      - "E. Glossary": appendix/e-glossary.md
